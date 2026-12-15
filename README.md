@@ -5,15 +5,15 @@ Founder & Owner of **[Leetcloud](https://leetcloud.id)** · Software Engineer @ 
 
 I build applications end-to-end — from code to the servers that run them: web apps & APIs, Linux servers, CI/CD, Cloudflare, and AI integration.
 
-🌐 **Portfolio:** [ridhoreynaldo.com](https://ridhoreynaldo.com) &nbsp;·&nbsp; ☁️ **Company:** [leetcloud.id](https://leetcloud.id) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/ridhoreynaldo)
+🌐 **Portfolio:** [ridhoreynaldo.com](https://ridhoreynaldo.com)&nbsp;·&nbsp;☁️ **Company:** [leetcloud.id](https://leetcloud.id)&nbsp;·&nbsp;📫 [LinkedIn](https://www.linkedin.com/in/ridhoreynaldo)
 
 ---
 
 ### 🚀 What I'm building
 - **[Leetcloud](https://leetcloud.id)** — IT consulting & app development studio (since June 2022): 50+ client projects, managed servers for 10+ production apps.
 - **[Pusat Latihan Indonesia](https://pusatlatihan.my.id)** — online CPNS tryout platform (CAT format).
-- **[ZABICA](https://zabica.id)**, **[ADZKIA SMART](https://adzkiasmart.com)**, **[Kampus Adzkia Kedinasan](https://kampusadzkiakedinasan.com)** — exam & learning platforms I build and operate.
-- More projects 👉 [ridhoreynaldo.com/proyek](https://ridhoreynaldo.com/proyek)
+- **[ZABICA](https://zabica.id)**, **[ADZKIA SMART](https://adzkiasmart.com)**, **[Kampus Adzkia Kedinasan](https://kampusadzkiakedinasan.com)** — exam & learning platforms (CAT format) for CPNS, PPPK, and PPPK.
+- More projects 👉 [ridhoreynaldo.com/proyek](https://ridhoreynaldo.com/proyek).
 
 ### 🛠️ Tech stack
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
@@ -32,9 +32,10 @@ I build applications end-to-end — from code to the servers that run them: web 
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
 ### 🎓 Background
-- B.Sc. Computer Science — Universitas Islam Negeri Sumatera Utara
-- Back End Engineer Bootcamp — Binar Academy · Scalable Web Service with Golang — Hacktiv8 (Top Participant FGA Batch 1)
+- B.Sc. Computer Science — Universitas Islam Negeri Sumatera Utara.
+- Back End Engineer Bootcamp — Binar Academy · Scalable Web Service with Golang — Hacktiv8 (Top Participant).
 - Microsoft Certified: Azure AI Fundamentals · AWS Certified Cloud Practitioner
 
 ---
+
 💬 Need an app or a server set up? → **[leetcloud.id](https://leetcloud.id)**
