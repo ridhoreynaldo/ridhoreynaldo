@@ -1,7 +1,7 @@
 # Hi, I'm Ridho Reynaldo 👋
 
 **Software Engineer & DevOps / Infrastructure Engineer** from Medan, Indonesia.
-Founder & Owner of **[Leetcloud](https://leetcloud.id)** · Full Stack Engineer @ Universitas Quality.
+Founder & Owner of **[Leetcloud](https://leetcloud.id)** · Software Engineer @ Universitas Quality.
 
 I build applications end-to-end — from code to the servers that run them: web apps & APIs, Linux servers, CI/CD, Cloudflare, and AI integration.
 
